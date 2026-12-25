@@ -1,2 +1,3 @@
 # tarih etiket boyut sha256 yol
 2027-02-24 acilan-kitap 23288224 e717c0aaed90a0eaca361c0f21365cb16a53a8d3958461ab22b97f45ad9341ef acilan-kitap/acilan-kitap-1.mp4
+2027-02-26 acilan-kitap 22533710 71c2a5d68c023a1fb01fb1071064c56a87e6f9094ebb7cb9d75c69e2ef7428f9 acilan-kitap/acilan-kitap-2.mp4
