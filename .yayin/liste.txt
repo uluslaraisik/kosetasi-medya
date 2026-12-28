@@ -11,3 +11,6 @@
 2027-07-09 doktrin-dersleri 14135853 f3a1499fe1c8114d55d3ddf9041979a0170dec4a92f9ca7e095c2f73259ed8e0 doktrin-dersleri/ders01-vahiy-reels1.mp4
 2027-07-11 doktrin-dersleri 15439175 2876de5c1c42ec6ae0aa0891b995b725b8792575da6dbaa322cab0252676e805 doktrin-dersleri/ders01-vahiy-reels2.mp4
 2027-07-13 doktrin-dersleri 14294079 7f3161342d1bf1e7e8fbed11da38b171aa54599fa208a7ae2fccfe5ff14d5527 doktrin-dersleri/ders01-vahiy-reels3.mp4
+2027-07-16 doktrin-dersleri 13191056 5bb06f53e4a456f92f7c1afcee7e822c89a31da032966e0da70447fb72f8a629 doktrin-dersleri/ders02-guvenilirlik-reels1.mp4
+2027-07-18 doktrin-dersleri 11104808 721e6b4484073f413229c42d6dcdfd80a8c4c5ac66c6bbd8027e739eba0a17c7 doktrin-dersleri/ders02-guvenilirlik-reels2.mp4
+2027-07-20 doktrin-dersleri 12236302 0b336411566d5c0725af6d9c66a303a5f5942e7f1f007c26be68cd0b39899e02 doktrin-dersleri/ders02-guvenilirlik-reels3.mp4
