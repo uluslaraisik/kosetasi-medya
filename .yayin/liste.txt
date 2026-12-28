@@ -14,3 +14,12 @@
 2027-07-16 doktrin-dersleri 13191056 5bb06f53e4a456f92f7c1afcee7e822c89a31da032966e0da70447fb72f8a629 doktrin-dersleri/ders02-guvenilirlik-reels1.mp4
 2027-07-18 doktrin-dersleri 11104808 721e6b4484073f413229c42d6dcdfd80a8c4c5ac66c6bbd8027e739eba0a17c7 doktrin-dersleri/ders02-guvenilirlik-reels2.mp4
 2027-07-20 doktrin-dersleri 12236302 0b336411566d5c0725af6d9c66a303a5f5942e7f1f007c26be68cd0b39899e02 doktrin-dersleri/ders02-guvenilirlik-reels3.mp4
+2027-07-23 doktrin-dersleri 12556467 468bb5a5d5b50f131048f0cddb107e1ea74c1359fc65f6dac0717bec21d1a820 doktrin-dersleri/ders03-tanri-kimdir-reels1.mp4
+2027-07-25 doktrin-dersleri 14604801 41aa148602d4897105bce798dc97a6652aa8f906c68ec5719f313d43cd1e1d33 doktrin-dersleri/ders03-tanri-kimdir-reels2.mp4
+2027-07-27 doktrin-dersleri 11365846 09e17db5f3410b44fbc0c834e13f0b0ab57f661d16d9094b694f32312d4a7b1e doktrin-dersleri/ders03-tanri-kimdir-reels3.mp4
+2027-07-30 doktrin-dersleri 13137080 2f3bf53fdc83ef8db37d18153e2c6edc8228bdf63ac878379f2ed781db835c26 doktrin-dersleri/ders04-uclu-birlik-reels1.mp4
+2027-08-01 doktrin-dersleri 9943632 5148f86afac2c5092c6d39876b001375e9492d127d06f011acf8c7be3803e6a7 doktrin-dersleri/ders04-uclu-birlik-reels2.mp4
+2027-08-03 doktrin-dersleri 11190710 4429d46eeae604a526299fd318f7d3310ac1e269052e119ba69a614cefb1dde2 doktrin-dersleri/ders04-uclu-birlik-reels3.mp4
+2027-08-06 doktrin-dersleri 12077887 03e962099633e7cfc2221e069f4415b0a42eaaa50c2af935ebb85e983fc06de5 doktrin-dersleri/ders05-ben-neden-varim-reels1.mp4
+2027-08-08 doktrin-dersleri 11092000 18730ab93b328c765907a04d004695805188d0944bfc0574f55f4ea4a5480d9a doktrin-dersleri/ders05-ben-neden-varim-reels2.mp4
+2027-08-10 doktrin-dersleri 12057636 72ebc6e5766042b145f0da4688754edc8c96b44bee858c21301c00b502c75d7c doktrin-dersleri/ders05-ben-neden-varim-reels3.mp4
