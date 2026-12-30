@@ -86,3 +86,9 @@
 2027-10-10 doktrin-dersleri 11756591 65554cf3d70a4d1675b708b04c8e99b507fe520e794369043cb765a966478a20 doktrin-dersleri/ders14-kilise-reels2.mp4
 2027-10-12 doktrin-dersleri 270845 5e8ae46e617c5818fe4e87fd5720e30e1b74df036693425cde76caa2bdce6728 doktrin-dersleri/ders14-kilise-reels3.jpg
 2027-10-12 doktrin-dersleri 11027677 463b59203c9c1f574d734a77f912e6a765327f367dc5abe8d620040e26b21bfa doktrin-dersleri/ders14-kilise-reels3.mp4
+2027-10-15 doktrin-dersleri 238716 0e19fac0bb6e550c8803bd3409ac0ca553b5d292106267602c8bf89c47db4645 doktrin-dersleri/ders15-son-reels1.jpg
+2027-10-15 doktrin-dersleri 11520999 8dd95a4a49bb64e6ccaa67f2335062fb1d01ed54865d5eb13218c2d66e329503 doktrin-dersleri/ders15-son-reels1.mp4
+2027-10-17 doktrin-dersleri 256730 7736baf85acc09bb6688d0e8d933abc473d6ab9b662e7a370d58a0f8b0711b9d doktrin-dersleri/ders15-son-reels2.jpg
+2027-10-17 doktrin-dersleri 12885042 f54b884d5096d25ba233a78d74adf7274895e40e004a816713667f7c89781647 doktrin-dersleri/ders15-son-reels2.mp4
+2027-10-19 doktrin-dersleri 282443 84b52fad45b311841e53d269791d1433456bf9c4546ae27428b89efb2f960853 doktrin-dersleri/ders15-son-reels3.jpg
+2027-10-19 doktrin-dersleri 11395283 646ee0794bc456dc589a202a9e73102ae622a5f32624d3e9f94eea49185b3287 doktrin-dersleri/ders15-son-reels3.mp4
