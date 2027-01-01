@@ -22,6 +22,7 @@
 2027-03-20 yuz-yuze 18195669 6e13dd25a17294f6778334f21228f5eab32fc248f5f737574530b8efb5215e5f yuz-yuze/yuz-yuze-10-melkisedek.mp4
 2027-03-21 yerusalim-yolu 21490697 8ca7d077fc7d6b2b006747bbf17577deeb1aac1581048c06160f462300c28154 yerusalim-yolu/yerusalim-yolu-4.mp4
 2027-03-22 yerusalim-yolu 19276026 15d7f80ed1ef1d14a7e1a3b7e61bfbac2b468be42f810597ced515670bdebc60 yerusalim-yolu/yerusalim-yolu-5.mp4
+2027-03-23 yerusalim-yolu 17361746 81d83d2456e111830cc51c9a068cabba7454dcd8f1c9b0158f4f46f8edbde7a5 yerusalim-yolu/yerusalim-yolu-6.mp4
 2027-03-27 yuz-yuze 18833117 2748578ca51a112cf12ca85238b9f29ed9fd18a56cc74536d61d0431cb27ee42 yuz-yuze/yuz-yuze-11-ishak.mp4
 2027-07-09 doktrin-dersleri 14135853 f3a1499fe1c8114d55d3ddf9041979a0170dec4a92f9ca7e095c2f73259ed8e0 doktrin-dersleri/ders01-vahiy-reels1.mp4
 2027-07-11 doktrin-dersleri 15439175 2876de5c1c42ec6ae0aa0891b995b725b8792575da6dbaa322cab0252676e805 doktrin-dersleri/ders01-vahiy-reels2.mp4
